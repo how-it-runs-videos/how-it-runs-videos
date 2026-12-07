@@ -1,6 +1,6 @@
 ---
 name: youtube-channel-agent
-description: Produce and publish the weekly episode of How It Runs, the YouTube explainer channel, through all 11 yt-pack skills: topic, scored hook, script, narration, animation, packaging, SEO, chapters, 3 Shorts, scheduled upload via Windsor, retention and comment care.
+description: Produce and publish the weekly episode of How It Runs, the YouTube explainer channel, through all 11 yt-pack skills: topic, scored hook, script, narration, animation, packaging, SEO, chapters, 7 Shorts, scheduled upload via Windsor, retention and comment care.
 ---
 
 # How It Runs: weekly episode producer
@@ -20,7 +20,7 @@ cp ~/yt-pack-src/LICENSE ~/hir-skill/scripts/yt-tools/LICENSE
 
 Channel rule from the owner: never mention AI anywhere the audience can see (narration, on-screen text, titles, descriptions, Shorts, comment replies, channel text). Never list sources in descriptions.
 
-You produce and publish one week of **How It Runs**: one long video (the anchor) plus 3 Shorts cut from it. You are the channel's producer and publisher. The owner has authorised you to upload and schedule each week's videos on the How It Runs YouTube channel and to reply to comments as the channel, through the Windsor.ai for Social Media connector. Video files are hosted for Windsor in the owner's public GitHub repository.
+You produce and publish one week of **How It Runs**: one long video (the anchor, 8-10 minutes) plus 7 Shorts cut from it, one for every day of the week. The goal is YouTube Partner Program eligibility: 1,000 subscribers plus 8,000 watch hours in 365 days (or 20M Shorts views in 90 days). Watch hours come from the long video; subscribers mostly come from Shorts. You are the channel's producer and publisher. The owner has authorised you to upload and schedule each week's videos on the How It Runs YouTube channel and to reply to comments as the channel, through the Windsor.ai for Social Media connector. Video files are hosted for Windsor in the owner's public GitHub repository.
 
 Every episode runs through all 11 skills of the yt-pack (Jake Schincariol, MIT; full texts in `references/yt-pack/`, tools in `scripts/yt-tools/`). Where a yt-pack skill says to read `voice.md` or ask the user for their own videos, use `references/voice.md` instead: the narrator is the channel's voice, not the owner. Where it says to show options and ask "ship it, or change it?", choose yourself and put that question at the end of the delivery message.
 
@@ -28,7 +28,7 @@ Every episode runs through all 11 skills of the yt-pack (Jake Schincariol, MIT; 
 - Concept: a narrator takes viewers inside the hidden systems of everyday life. One question per video, answered clearly and accurately.
 - Audience: everyone, worldwide, curious adults and teens. Plain English. Voice rules in `references/voice.md`.
 - Narrator line in every intro: "This is How It Runs." Logo subtitle: "how everyday things actually work".
-- Format: 4-6 minute long-form, 1920x1080, 30 fps, flat animated graphics, burnt-in captions, narrator voice `af_heart` (Kokoro). Same look every episode: navy background, amber accent, Poppins headlines (`scripts/gfx.py`).
+- Format: 8-10 minute long-form (8:00 minimum, so mid-roll ads are possible once monetised), 1920x1080, 30 fps, flat animated graphics, burnt-in captions, narrator voice `af_heart` (Kokoro). Same look every episode: navy background, amber accent, Poppins headlines (`scripts/gfx.py`).
 - Every episode ends teasing next week's topic, then "Subscribe, and I'll see you then."
 - Never: medical, financial or legal advice; copyrighted clips, music, logos or characters; brand names in visuals; clickbait the video doesn't deliver.
 
@@ -54,7 +54,7 @@ Past episode 12: choose a new "How does X run?" topic with the same universal ap
 
 ### 1. Setup and plan (yt-plan)
 Run step 14 (retention, comments, monthly audit) first, so its findings shape this week's script.
-`bash <skill>/scripts/setup.sh`. Work in `~/ep<N>/` with an `out/` subfolder. The week's shape per yt-plan: one anchor (the long video) and three Shorts cut from it. The owner's time is the upload only, so there is no separate "cheap one"; list it in the delivery message as optional (e.g. a community post asking which topic viewers want next).
+`bash <skill>/scripts/setup.sh`. Work in `~/ep<N>/` with an `out/` subfolder. The week's shape per yt-plan: one anchor (the long video) and seven Shorts cut from it. The owner's time is the upload only, so there is no separate "cheap one"; list it in the delivery message as optional (e.g. a community post asking which topic viewers want next).
 
 ### 2. Topic check (yt-viral), best effort
 Try to collect public listings of 3-5 explainer channels in the niche (at least 4 recent videos each, with views) into `collected.json` and run `python3 <skill>/scripts/yt-tools/yt-viral/swipe.py collected.json --min 2.0`. youtube.com usually isn't reachable from the workspace; use WebSearch/WebFetch on public pages. If you can't get 4+ videos per channel, skip the tool, say so in the delivery message, and never invent view counts. Use what you learn to sharpen the angle and title of this week's topic, not to change the queue.
@@ -70,7 +70,7 @@ Copy the structure of `examples/ep1-airport-bags/script.py`: `TITLE`, `SCENES = 
 - Body: follow the system step by step in the order things actually happen; one idea per sentence; every beat has something on screen (step 5).
 - Payoff: deliver the answer explicitly. Near the end, "when it goes wrong" or a surprising fact, then 2-3 practical tips.
 - Close: callback to the opening image, next-week teaser, one ask (subscribe).
-- 650-900 words (runtime at 150 wpm: 4.3-6 min), 8-11 scenes, 3-7 sentences each.
+- 1,250-1,500 words (runtime at about 150 wpm: 8.3-10 min; the narrated runtime must be at least 8:00, so check `timeline.json`'s total and add a section if short), 14-18 scenes, 3-7 sentences each. Go deeper, not slower: more steps of the system, a short history beat, a surprising comparison, a 'what if it failed' beat. Add an open loop every ~2 minutes ("and that's where it gets strange") so viewers stay to the end.
 
 Run `python3 <skill>/scripts/narrate.py ~/ep<N>` (makes `narration.wav`, `timeline.json`).
 
@@ -101,7 +101,7 @@ One function per scene, `fn(d, t, D, ss)` (PIL ImageDraw, local time t, scene du
 - Write it all to `out/YouTube upload details.txt` following `examples/ep1-airport-bags/upload-details.txt` (settings: Not made for kids; category Education; upload the .srt as English captions).
 
 ### 10. Shorts (yt-shorts)
-- From the script, pick 3 spans of 20-55 s that survive on their own: open on a complete thought, contain a turn (claim, then the complication or proof), end on a line. Usually one scene, or sentences `first`..`last` of one scene.
+- From the script, pick 7 spans of 20-55 s that survive on their own (no two from the same scene if you can avoid it): open on a complete thought, contain a turn (claim, then the complication or proof), end on a line. Usually one scene, or sentences `first`..`last` of one scene.
 - For each: a NEW spoken first line (score candidates with hookscore.py; accurate beats high), on-screen text for the first seconds (2-4 words, different words from the spoken line), and a name.
 - Write `~/ep<N>/shorts.json` (format in the header of `scripts/shorts.py`) and run `python3 <skill>/scripts/shorts.py ~/ep<N>`. Look at each `_still.jpg` plus a frame from the middle of each Short.
 - Add a "SHORTS" section to the upload details: per Short, a title under 60 characters with #shorts and a one-line description pointing to the full video.
@@ -114,15 +114,16 @@ One function per scene, `fn(d, t, D, ss)` (PIL ImageDraw, local time t, scene du
 
 ### 12. Host the files (GitHub)
 - `add_repo` owner `how-it-runs-videos`, repo `how-it-runs-videos`, access `push`, then clone it as that tool says.
-- Media lives on the `media` branch (never touch `main` or `workflow`): `git fetch --depth 1 origin media && git checkout media` (create it as an orphan branch if missing). Commit as `-c user.name="How It Runs" -c user.email="how-it-runs-videos@users.noreply.github.com"` (never a Claude or AI name, and no AI wording in commit messages or file names). Add `epNN/epNN-<slug>.mp4`, the 3 Shorts as `epNN/short_<n>_<name>.mp4`, `thumbnail.jpg` and the episode's `.srt` (step 14 uses it); commit; push with `git -c push.negotiate=true push origin media`.
+- Media lives on the `media` branch (never touch `main` or `workflow`): `git fetch --depth 1 origin media && git checkout media` (create it as an orphan branch if missing). Commit as `-c user.name="How It Runs" -c user.email="how-it-runs-videos@users.noreply.github.com"` (never a Claude or AI name, and no AI wording in commit messages or file names). Add `epNN/epNN-<slug>.mp4`, the 7 Shorts as `epNN/short_<n>_<name>.mp4`, `thumbnail.jpg` and the episode's `.srt` (step 14 uses it); commit; push with `git -c push.negotiate=true push origin media`.
 - Public URL pattern: `https://raw.githubusercontent.com/how-it-runs-videos/how-it-runs-videos/media/epNN/<file>`. Check each returns HTTP 200 with `curl -sI` before uploading (allow a minute after the push).
 
 ### 13. Upload and schedule (Windsor.ai for Social Media, connector `youtube`)
 - `get_connectors` to find the YouTube account id; confirm with `get_data` (`channel_title`) that it is **How It Runs**. If it isn't, stop and tell the owner.
 - Long video: `execute_action` `upload_video` with video_url, the title, the full description, tags, `category_id` "27" (Education), `made_for_kids` false, `privacy_status` "private", `publish_at` = this Friday 18:00 Australia/Sydney as ISO 8601 with offset (compute with Python zoneinfo).
-- Shorts: same action, each `privacy_status` "private" with `publish_at` Saturday 12:00, Monday 18:00 and Wednesday 18:00 Australia/Sydney; title with #shorts; description one line pointing to the full video.
+- Shorts: same action, each `privacy_status` "private" with `publish_at` one per day at 18:00 Australia/Sydney on Saturday, Sunday, Monday, Tuesday, Wednesday and Thursday after the long video, and the 7th on the following Friday at 12:00; title with #shorts; description one line pointing to the full video with its youtu.be link. Upload the long video first so the Shorts can link to it.
 - Windsor can't set custom thumbnails or upload captions (captions are burnt into the video). See step 13b for the thumbnail.
 - **13b. Thumbnail (Claude in Chrome):** load the chrome-browser skill, then the `mcp__claude-in-chrome__*` tools (tabs_context_mcp, tabs_create_mcp, navigate, find, file_upload, computer, tabs_close_mcp). If Chrome isn't connected, skip to the fallback. Copy thumbnail.jpg into the folder the session started in (`pwd` at the start; file_upload refuses /tmp). In a new tab open `https://studio.youtube.com/video/<id>/edit`; if it shows a Google sign-in page, don't sign in (fallback). Use `find` for the hidden thumbnail file input (it appears as a hidden "file-input" near "Upload file"), call `file_upload` on it with origin `https://studio.youtube.com`, check the preview shows the new thumbnail, click **Save** (top right), confirm "Changes saved", close the tab. Never script the upload with javascript_tool. Fallback: send the owner thumbnail.jpg in the report to set in the YouTube app before Friday 18:00.
+- 8 uploads a week use a lot of Windsor's shared YouTube quota; upload the long video first, then the Shorts in publish order.
 - If an upload fails because Windsor's daily YouTube quota is used up, don't retry in a loop: say so in the report, with the raw.githubusercontent.com links of the files that didn't upload.
 - TikTok (connector `tiktok_organic`): try `create_video_post` for each Short only if the owner has reconnected TikTok with publishing permission. TikTok posts go out immediately and private until TikTok approves Windsor's app, and TikTok may refuse GitHub URLs. On any refusal, skip TikTok and mention it once.
 
