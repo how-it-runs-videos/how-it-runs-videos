@@ -1,0 +1,436 @@
+1
+00:00:00,300 --> 00:00:09,558
+Your card has no battery, but in the few seconds after you tap it, it creates a code
+that has never existed before, and your bank decides whether to trust you.
+
+2
+00:00:09,938 --> 00:00:12,797
+You hear a beep, you grab your coffee, and you walk away.
+
+3
+00:00:13,177 --> 00:00:20,409
+But in that moment, a message has travelled from the shop to your bank and
+back, through computers run by several different companies.
+
+4
+00:00:20,789 --> 00:00:27,850
+One of the biggest card networks says its system can handle up to eighty-three
+thousand of those messages every second.
+
+5
+00:00:28,230 --> 00:00:30,705
+So what actually happens in those few seconds?
+
+6
+00:00:31,085 --> 00:00:32,301
+This is How It Runs.
+
+7
+00:00:33,381 --> 00:00:38,671
+Here's the plan: we'll follow one tap, step by step, from your card to your bank
+and back again.
+
+8
+00:00:39,051 --> 00:00:40,353
+There are five players.
+
+9
+00:00:40,733 --> 00:00:41,991
+You, the cardholder.
+
+10
+00:00:42,371 --> 00:00:44,846
+The shop, which the industry calls the merchant.
+
+11
+00:00:45,226 --> 00:00:47,679
+The shop's payment company, called the acquirer.
+
+12
+00:00:48,060 --> 00:00:50,342
+The card network, which connects everyone.
+
+13
+00:00:50,722 --> 00:00:53,751
+And your bank, which issued your card, so it's called the issuer.
+
+14
+00:00:54,831 --> 00:00:58,117
+It starts with a card that, on its own, can't do anything at all.
+
+15
+00:00:58,497 --> 00:01:00,075
+There's no battery inside.
+
+16
+00:01:00,455 --> 00:01:07,069
+The payment terminal gives off a weak radio field, and when your card comes
+close enough, that field powers the chip.
+
+17
+00:01:07,449 --> 00:01:09,518
+Close enough means a few centimetres.
+
+18
+00:01:09,898 --> 00:01:15,893
+Contactless payments are designed to work only between zero and about four
+centimetres from the reader.
+
+19
+00:01:16,273 --> 00:01:19,302
+That's why you have to tap, not wave from across the room.
+
+20
+00:01:20,382 --> 00:01:23,902
+Once it wakes up, the chip and the terminal have a quick conversation.
+
+21
+00:01:24,282 --> 00:01:30,896
+The terminal sends details like the amount, and the chip answers with your card
+details plus something much more important.
+
+22
+00:01:31,275 --> 00:01:34,625
+A one-time security code, created just for this payment.
+
+23
+00:01:35,005 --> 00:01:41,640
+The old magnetic stripe on the back held the same data every time, so a copy of it
+could be used again and again.
+
+24
+00:01:42,020 --> 00:01:44,857
+The chip's code is different for every transaction.
+
+25
+00:01:45,237 --> 00:01:50,997
+If a thief recorded it, it would be useless the next time, because your bank checks
+that each code is fresh.
+
+26
+00:01:52,077 --> 00:01:55,128
+If you pay with your phone or watch, there's an extra trick.
+
+27
+00:01:55,507 --> 00:01:59,177
+Your real card number usually isn't on the device at all.
+
+28
+00:01:59,557 --> 00:02:04,847
+Instead, the phone holds a stand-in number called a token, which is tied to that
+one device.
+
+29
+00:02:05,227 --> 00:02:09,174
+The shop only ever sees the token, which is worthless if it's stolen.
+
+30
+00:02:09,554 --> 00:02:14,930
+And if you lose your phone, the token can be cancelled, without your bank having
+to send you a new card.
+
+31
+00:02:15,310 --> 00:02:18,873
+And all of that happens before the message has even left the shop.
+
+32
+00:02:19,253 --> 00:02:22,773
+Now the message has to leave the shop, and that's where it gets busy.
+
+33
+00:02:23,853 --> 00:02:31,853
+The terminal packs everything into an authorisation request: the card details, the
+one-time code, the amount, and who the shop is.
+
+34
+00:02:32,233 --> 00:02:35,860
+It sends that request to the shop's payment company, the acquirer.
+
+35
+00:02:36,240 --> 00:02:40,826
+The acquirer is the business that signed the shop up to take cards in the first
+place.
+
+36
+00:02:41,206 --> 00:02:44,897
+It can't approve your payment, because it doesn't know anything about your
+account.
+
+37
+00:02:45,277 --> 00:02:47,197
+It just needs to find out who does.
+
+38
+00:02:47,577 --> 00:02:55,193
+So it reads the first digits of the card number, which identify the network and the
+bank that issued the card, and passes the message on.
+
+39
+00:02:56,273 --> 00:02:58,214
+Next stop: the card network.
+
+40
+00:02:58,594 --> 00:03:03,544
+Think of it as a giant switchboard that connects millions of shops to thousands of
+banks.
+
+41
+00:03:03,924 --> 00:03:10,132
+One of the biggest networks says it handles more than three hundred and
+twenty-two billion transactions a year.
+
+42
+00:03:10,512 --> 00:03:17,018
+It reaches more than two hundred countries and territories, and more than one
+hundred and fifty million merchant locations.
+
+43
+00:03:17,398 --> 00:03:26,636
+To stay up, it runs seven independent data centres, and it says its systems are
+available 99.9999 percent of the time.
+
+44
+00:03:27,016 --> 00:03:31,517
+The network's job here is to route your request to the one bank that can answer it.
+
+45
+00:03:32,597 --> 00:03:35,392
+Finally, the message reaches your bank, the issuer.
+
+46
+00:03:35,772 --> 00:03:40,934
+This is the moment that matters, and it's the only place in the chain that knows
+about your money.
+
+47
+00:03:41,314 --> 00:03:45,624
+First, it checks that the card is real, and that the one-time code is valid.
+
+48
+00:03:46,004 --> 00:03:52,105
+Then it checks the card's status: is it expired, or has it been reported lost, stolen
+or frozen?
+
+49
+00:03:52,485 --> 00:03:57,306
+Then the money: is there enough in the account, or enough credit left, to cover
+this amount?
+
+50
+00:03:58,386 --> 00:04:01,096
+But there's one more check, and it's the strangest one.
+
+51
+00:04:01,476 --> 00:04:04,633
+Your bank also asks: does this payment look like fraud?
+
+52
+00:04:05,013 --> 00:04:09,813
+Its systems look for red flags that suggest the payment might not really be from
+you.
+
+53
+00:04:10,193 --> 00:04:16,102
+Fraud checks like these happen during authorisation, in real time, before the shop
+gets an answer.
+
+54
+00:04:16,482 --> 00:04:22,925
+One card network says its own fraud systems prevent more than forty billion
+dollars of fraud every year.
+
+55
+00:04:23,305 --> 00:04:26,804
+All of this happens while you're still holding your card over the terminal.
+
+56
+00:04:27,884 --> 00:04:29,676
+Then your bank makes its decision.
+
+57
+00:04:30,056 --> 00:04:38,930
+The answer is tiny: a short code meaning approved, or a code giving the reason
+for a decline, like insufficient funds or an expired card.
+
+58
+00:04:39,310 --> 00:04:43,428
+It travels back the way it came: bank, network, acquirer, terminal.
+
+59
+00:04:43,808 --> 00:04:46,752
+The terminal beeps, the screen says approved, and you're done.
+
+60
+00:04:47,132 --> 00:04:51,420
+Payment companies describe the whole round trip as taking just a few seconds.
+
+61
+00:04:52,500 --> 00:04:55,038
+So what does a decline look like from the inside?
+
+62
+00:04:55,418 --> 00:04:58,768
+Your bank doesn't just say no, it sends back a reason code.
+
+63
+00:04:59,148 --> 00:05:06,060
+Some of the most common reasons are simple: not enough funds, an invalid card
+number, or a card that has expired.
+
+64
+00:05:06,440 --> 00:05:11,986
+Sometimes the answer means call us, which tells the shop to contact the bank
+before going ahead.
+
+65
+00:05:12,366 --> 00:05:18,020
+And one code tells the shop to keep the card, usually because it's been reported
+lost or stolen.
+
+66
+00:05:18,400 --> 00:05:22,666
+Approved or declined, the decision comes back in the same few seconds.
+
+67
+00:05:23,046 --> 00:05:27,484
+But here's the twist: even when it's approved, no money has actually moved.
+
+68
+00:05:28,564 --> 00:05:31,508
+What your bank gave the shop was a promise, not a payment.
+
+69
+00:05:31,888 --> 00:05:37,605
+It places a hold on your account, which reduces the money you have available by
+the amount of the sale.
+
+70
+00:05:37,985 --> 00:05:40,972
+That's the pending transaction you see in your banking app.
+
+71
+00:05:41,352 --> 00:05:46,024
+Most of these holds expire after five to ten days if the shop never collects.
+
+72
+00:05:46,404 --> 00:05:55,150
+Hotels and petrol stations often place a hold before they know the final amount,
+which is why a pending charge can look different from your receipt.
+
+73
+00:05:56,230 --> 00:06:00,262
+The real money moves later, in two stages called clearing and settlement.
+
+74
+00:06:00,642 --> 00:06:06,594
+Clearing is when the shop's side and your bank swap the final details of the sale
+and agree on what's owed.
+
+75
+00:06:06,974 --> 00:06:13,161
+Settlement is when the money actually moves, from your bank, through the
+network, to the acquirer, and then to the shop.
+
+76
+00:06:13,541 --> 00:06:16,826
+The shop usually sees the money in its account within a few days.
+
+77
+00:06:17,206 --> 00:06:19,446
+So the beep is just the start of the journey.
+
+78
+00:06:20,526 --> 00:06:22,574
+This system wasn't always this safe.
+
+79
+00:06:22,954 --> 00:06:30,890
+The chip standard used today was first published in 1996, by the card companies
+working together, and it's called EMV.
+
+80
+00:06:31,270 --> 00:06:37,030
+In 1999, they set up a body called EMVCo to keep that standard up to date.
+
+81
+00:06:37,410 --> 00:06:40,888
+Today it's owned jointly by six of the world's card networks.
+
+82
+00:06:41,268 --> 00:06:51,060
+By 2022, EMVCo said nearly twelve billion cards used secure chips, and over
+ninety percent of in-person card transactions were chip-based.
+
+83
+00:06:51,440 --> 00:06:56,581
+But a system this big has a weak point, and in 2018, millions of people found it.
+
+84
+00:06:57,661 --> 00:07:04,296
+On the first of June 2018, at about half past two in the afternoon, payments
+started failing across Europe.
+
+85
+00:07:04,676 --> 00:07:12,889
+A part inside a network switch, in one of a card network's main data centres,
+suffered what the company called a very rare partial failure.
+
+86
+00:07:13,269 --> 00:07:15,893
+It also stopped the backup switch from taking over.
+
+87
+00:07:16,273 --> 00:07:23,206
+Over about ten hours, fifty-one point two million transactions were started, and
+five point two million of them failed.
+
+88
+00:07:23,586 --> 00:07:28,173
+At the worst moments, around thirty-five percent of attempted card payments
+failed.
+
+89
+00:07:28,553 --> 00:07:34,697
+The Bank of England later ordered the company to carry out the
+recommendations of an independent review.
+
+90
+00:07:35,777 --> 00:07:38,380
+So, three things worth knowing next time you tap.
+
+91
+00:07:38,760 --> 00:07:46,184
+If a pending charge looks too big, especially at a hotel or petrol station, it may be
+a hold, not the final amount.
+
+92
+00:07:46,564 --> 00:07:50,937
+Paying with your phone or watch keeps your real card number away from the
+shop.
+
+93
+00:07:51,317 --> 00:07:58,250
+And if your payment is declined, the decision usually came from your bank, not
+the shop, so your bank is the one to ask.
+
+94
+00:07:59,330 --> 00:08:02,765
+So the next time you hear that beep, remember what it really means.
+
+95
+00:08:03,145 --> 00:08:10,846
+A chip with no battery made a code that will never be used again, and your bank
+checked it, your card, your balance, and the signs of fraud.
+
+96
+00:08:11,226 --> 00:08:17,136
+The answer crossed the network and came back, all in a few seconds, and the
+money will follow days later.
+
+97
+00:08:17,516 --> 00:08:20,182
+Next week: how does the internet cross the ocean?
+
+98
+00:08:20,562 --> 00:08:22,418
+Subscribe, and I'll see you then.
